@@ -1,0 +1,365 @@
+/* sm */
+@media screen and (min-width: 640px) {
+  .w-sm-100 {
+    width: 100%;
+  }
+
+  .w-sm-75 {
+    width: 75%;
+  }
+
+  .w-sm-50 {
+    width: 50%;
+  }
+
+  .w-sm-33 {
+    width: 33.3333%;
+  }
+
+  .w-sm-25 {
+    width: 25%;
+  }
+
+  .d-sm-none {
+    display: none;
+  }
+
+  .d-sm-block {
+    display: block;
+  }
+
+  .d-sm-flex {
+    display: flex;
+  }
+
+  .flex-sm-column {
+    flex-direction: column;
+}
+
+
+.flex-sm-row {
+    flex-direction: row;
+}
+
+.justify-content-sm-center {
+    justify-content: center;
+}
+
+.justify-content-sm-between {
+    justify-content: between;
+}
+
+.inner{
+  padding: 10.5px 21px;
+}
+
+.navbar{
+  padding: 14px;
+}
+}
+
+/* md */
+@media screen and (min-width: 768px) {
+  .w-md-100 {
+    width: 100%;
+  }
+
+  .w-md-75 {
+    width: 75%;
+  }
+
+  .w-md-50 {
+    width: 50%;
+  }
+
+  .w-md-33 {
+    width: 33.3333%;
+  }
+
+  .w-md-25 {
+    width: 25%;
+  }
+
+  .d-md-none {
+    display: none;
+  }
+
+  .d-md-block {
+    display: block;
+  }
+
+  .d-md-flex {
+    display: flex;
+  }
+
+  .flex-md-column {
+    flex-direction: column;
+}
+
+
+.flex-md-row {
+    flex-direction: row;
+}
+
+.justify-content-md-center {
+    justify-content: center;
+}
+
+.justify-content-md-between {
+    justify-content: between;
+}
+
+.hero-lft h2{
+  font-size: 72px;
+}
+
+.logo-black{
+    font-size: 30px;
+}
+
+.trending{
+    padding: 14px 7px;
+    font-size: 14px;
+    width: 160px;
+}
+
+.navbar {
+  padding: 16px;
+}
+
+}
+
+/* lg */
+@media screen and (min-width: 1024px) {
+  .w-lg-100 {
+    width: 100%;
+  }
+
+  .w-lg-75 {
+    width: 75%;
+  }
+
+  .w-lg-50 {
+    width: 50%;
+  }
+
+  .w-lg-33 {
+    width: 33.3333%;
+  }
+
+  .w-lg-25 {
+    width: 25%;
+  }
+
+  .d-lg-none {
+    display: none;
+  }
+
+  .d-lg-block {
+    display: block;
+  }
+
+  .d-lg-flex {
+    display: flex;
+  }
+
+  .flex-lg-column {
+    flex-direction: column;
+}
+
+
+.flex-lg-row {
+    flex-direction: row;
+}
+
+.justify-content-lg-center {
+    justify-content: center;
+}
+
+.justify-content-lg-between {
+    justify-content: between;
+}
+
+.hero-lft h2{
+  font-size: 72px;
+}
+
+.hero-lft .container{
+  justify-content: flex-start;
+}
+
+.hero .container{
+    width: 80%;
+}
+
+.inner{
+  width: 84%;
+  margin: auto;
+  padding: 12px 24px;
+}
+
+.card{
+width: 50%;
+gap:8px;
+}
+
+.rebellion-lft{
+    width: 48%;
+    gap: 20px;
+}
+
+.rebellion-lft .invite h3{
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 40px;
+    margin: 0;
+}
+
+.container .authore h3{
+    font-size: 48px;
+    font-weight: 900;
+    margin: auto;
+    padding-inline: 55px;
+    line-height: 48px;
+}
+}
+
+/* xl */
+@media screen and (min-width: 1280px) {
+  .w-xl-100 {
+    width: 100%;
+  }
+
+  .w-xl-75 {
+    width: 75%;
+  }
+
+  .w-xl-50 {
+    width: 50%;
+  }
+
+  .w-xl-33 {
+    width: 33.3333%;
+  }
+
+  .w-xl-25 {
+    width: 25%;
+  }
+
+  
+
+  .d-xl-none {
+    display: none;
+  }
+
+  .d-xl-block {
+    display: block;
+  }
+
+  .d-xl-flex {
+    display: flex;
+  }
+
+  .flex-xl-column {
+    flex-direction: column;
+}
+
+
+.flex-xl-row {
+    flex-direction: row;
+}
+
+.justify-content-xl-center {
+    justify-content: center;
+}
+
+.justify-content-xl-between {
+    justify-content: between;
+}
+
+.card{
+width: 50%;
+}
+
+.card{
+width: 32%;
+gap: 8px;
+}
+
+.authore h3{
+    font-size: 3rem;
+    font-weight: 900;
+    margin: auto;
+    line-height: 48px;
+}
+
+.authore{
+justify-content: center;
+align-items: center;
+margin-bottom: 64px;
+}
+
+.authore p{
+    font-size: 20px;
+    font-weight: 600;
+    color: #525252;
+    margin-bottom: 0;
+}
+}
+
+/* xxl */
+@media screen and (min-width: 1536px) {
+  .w-xxl-100 {
+    width: 100%;
+  }
+
+  .w-xxl-75 {
+    width: 75%;
+  }
+
+  .w-xxl-50 {
+    width: 50%;
+  }
+
+  .w-xxl-33 {
+    width: 33.3333%;
+  }
+
+  .w-xxl-25 {
+    width: 25%;
+  }
+
+  
+
+  .d-xxl-none {
+    display: none;
+  }
+
+  .d-xxl-block {
+    display: block;
+  }
+
+  .dd-xxlflex {
+    display: flex;
+  }
+
+  .flex-xx-column {
+    flex-direction: column;
+}
+
+
+.flex-xx-row {
+    flex-direction: row;
+}
+
+.justify-content-rowcenter {
+    justify-content: center;
+}
+
+
+.justify-content-rowbetween {
+    justify-content: between;
+}
+
+
+}
